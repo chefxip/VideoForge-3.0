@@ -2,12 +2,10 @@
 
 Projet Android de reconstruction à partir de l'APK fourni. Cette archive est un **projet source**, pas un APK déjà compilé.
 
-## Ce qui fonctionne dans cette base
-- Interface récupérée depuis l'APK fourni (`index.html`, `app.js`).
-- Chargement local de l'interface dans Android WebView.
-- Pont Android pour copier du texte, partager un prompt et ouvrir LTX Studio.
-- Projet Gradle Android configuré pour JDK 17 / Android SDK 35.
-- Workflow GitHub Actions pour compiler et publier un APK debug téléchargeable.
+## État réel du dépôt
+- Le projet Gradle Android et le workflow GitHub Actions compilent une application Android minimale installable.
+- L'interface originale (`index.html`, `app.js`) et le moteur vidéo ne sont pas présents dans ce dépôt ; l'application affiche cet état au démarrage.
+- Le bouton `Android.video(...)` et les fonctions de génération vidéo ne sont donc pas disponibles ici.
 
 ## Ce qui reste à développer et tester
 - Réimplémenter le moteur MP4 historique : les sources Java originales n'étaient pas dans les fichiers fournis.
